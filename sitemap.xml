@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://dusays.com/mianze/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://dusays.com/says/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://dusays.com/sffw/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -38,15 +56,6 @@
   </url>
   
   <url>
-    <loc>https://dusays.com/fcircle/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://dusays.com/friends/</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -56,16 +65,7 @@
   </url>
   
   <url>
-    <loc>https://dusays.com/mianze/</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://dusays.com/says/</loc>
+    <loc>https://dusays.com/fcircle/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -75,6 +75,15 @@
   
   <url>
     <loc>https://dusays.com/7bu/</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://dusays.com/posts/901/</loc>
     
     <lastmod>2026-12-03</lastmod>
     
