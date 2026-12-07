@@ -1,0 +1,11 @@
+{
+  "posts": 900,
+  "words": 1247486,
+  "updated": "2026-12-04",
+  "categories": 10,
+  "tags": 200,
+  "since": "2019-07-10",
+  "generated_at": "2026-12-07T10:25:37+08:00",
+  "source": "hexo locals (site.posts)",
+  "word_count_rule": "utf16-units, strip-js-whitespace, stripHTML(post.content)"
+}
