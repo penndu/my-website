@@ -5,7 +5,7 @@
   "categories": 10,
   "tags": 200,
   "since": "2019-07-10",
-  "generated_at": "2026-12-08T13:18:45+08:00",
+  "generated_at": "2026-12-09T10:00:14+08:00",
   "source": "hexo locals (site.posts)",
   "word_count_rule": "utf16-units, strip-js-whitespace, stripHTML(post.content)"
 }
