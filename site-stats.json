@@ -1,11 +1,11 @@
 {
   "posts": 901,
-  "words": 1248853,
+  "words": 1248845,
   "updated": "2026-12-10",
   "categories": 10,
   "tags": 201,
   "since": "2019-07-10",
-  "generated_at": "2026-12-12T16:21:10+08:00",
+  "generated_at": "2026-12-12T23:52:14+08:00",
   "source": "hexo locals (site.posts)",
   "word_count_rule": "utf16-units, strip-js-whitespace, stripHTML(post.content)"
 }
