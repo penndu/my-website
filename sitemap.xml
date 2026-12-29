@@ -20,6 +20,15 @@
   </url>
   
   <url>
+    <loc>https://dusays.com/jszc/</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://dusays.com/mianze/</loc>
     
     <lastmod>2026-12-29</lastmod>
@@ -29,25 +38,16 @@
   </url>
   
   <url>
-    <loc>https://dusays.com/says/</loc>
-    
-    <lastmod>2026-12-29</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://dusays.com/sffw/</loc>
-    
-    <lastmod>2026-12-29</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://dusays.com/shuoshuo/</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://dusays.com/says/</loc>
     
     <lastmod>2026-12-29</lastmod>
     
